@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AiA Privacy Policy - how Paliz collects, uses, and protects your information.">
+  <meta name="theme-color" content="#0E53D9">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <title>Privacy Policy | AiA</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --text: #1a1a2e;
+      --muted: #5c5c6f;
+      --accent: #0e53d9;
+      --accent-soft: #e8f0fd;
+      --border: #e4e6ef;
+      --bg: #ffffff;
+      --surface: #f7f8fc;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(8px);
+      background: rgba(255, 255, 255, 0.92);
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-link:hover .brand-name {
+      color: var(--accent);
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+    }
+
+    .brand-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      line-height: 1.1;
+      transition: color 0.15s ease;
+    }
+
+    .brand-tagline {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.2;
+    }
+
+    .header-home {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--muted);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .header-home:hover {
+      color: var(--accent);
+    }
+
+    .page-hero {
+      background: linear-gradient(180deg, var(--accent-soft) 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 0 2rem;
+    }
+
+    .hero-logo {
+      width: 72px;
+      height: 72px;
+      margin-bottom: 1.25rem;
+    }
+
+    main {
+      padding: 2.5rem 0 4rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      line-height: 1.2;
+    }
+
+    .effective-date {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    h2 {
+      margin: 2.25rem 0 0.75rem;
+      font-size: 1.25rem;
+      line-height: 1.35;
+    }
+
+    h3 {
+      margin: 1.5rem 0 0.5rem;
+      font-size: 1.05rem;
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.35rem;
+    }
+
+    li + li {
+      margin-top: 0.35rem;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    a:hover {
+      text-decoration: none;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+      background: var(--surface);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.75rem;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .footer-logo {
+      width: 32px;
+      height: 32px;
+    }
+
+    .footer-name {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .footer-copy {
+      margin: 0;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.35rem 1rem;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand-link" href="https://aiaplus.com" aria-label="AiA home">
+        <img class="brand-logo" src="./assets/aia_logo.svg" alt="" width="40" height="40">
+        <span class="brand-text">
+          <span class="brand-name">AiA</span>
+          <span class="brand-tagline">Multi-model AI assistant</span>
+        </span>
+      </a>
+      <a class="header-home" href="https://aiaplus.com">Back to app</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <img class="hero-logo" src="./assets/aia_logo.svg" alt="AiA logo" width="72" height="72">
+      <h1>Privacy Policy</h1>
+      <p class="effective-date"><strong>Effective Date:</strong> June 6, 2026</p>
+    </div>
+  </section>
+
+  <main>
+    <div class="container">
+      <p>Paliz ("Company", "we", "our", or "us") operates the AiA application, website, and related services (collectively, the "Service").</p>
+      <p>This Privacy Policy explains how we collect, use, disclose, and protect your information when you use AiA.</p>
+      <p>By accessing or using the Service, you agree to the collection and use of information in accordance with this Privacy Policy.</p>
+
+      <h2>Information We Collect</h2>
+
+      <h3>Account Information</h3>
+      <p>When you create an account, we may collect:</p>
+      <ul>
+        <li>Email address</li>
+        <li>Username or display name</li>
+        <li>Authentication and account-related information</li>
+      </ul>
+
+      <h3>User Content</h3>
+      <p>To provide AI-powered features, we may collect and process content you submit through the Service, including:</p>
+      <ul>
+        <li>Chat messages and prompts</li>
+        <li>Conversation history</li>
+        <li>Images</li>
+        <li>Documents and files</li>
+        <li>Voice recordings and audio messages</li>
+        <li>Feedback and support requests</li>
+      </ul>
+
+      <h3>Automatically Collected Information</h3>
+      <p>When you use the Service, we may automatically collect certain information, including:</p>
+      <ul>
+        <li>Device type</li>
+        <li>Operating system</li>
+        <li>Browser type</li>
+        <li>IP address</li>
+        <li>Application usage information</li>
+        <li>Error logs and diagnostic information</li>
+        <li>Date and time of access</li>
+      </ul>
+
+      <h2>How We Use Information</h2>
+      <p>We use collected information to:</p>
+      <ul>
+        <li>Provide and maintain the Service</li>
+        <li>Authenticate users and manage accounts</li>
+        <li>Generate AI-powered responses and features</li>
+        <li>Process uploaded files and content</li>
+        <li>Improve application performance and reliability</li>
+        <li>Monitor usage and diagnose technical issues</li>
+        <li>Respond to customer support requests</li>
+        <li>Protect the security and integrity of the Service</li>
+        <li>Comply with legal obligations</li>
+      </ul>
+
+      <h2>AI Processing</h2>
+      <p>AiA provides AI-powered features that process user-submitted content.</p>
+      <p>Information that you provide, including prompts, conversations, uploaded files, images, and voice content, may be processed solely for the purpose of delivering the requested functionality and generating responses.</p>
+      <p>Users should avoid submitting highly sensitive personal information unless necessary for the intended use of the Service.</p>
+
+      <h2>Analytics and Diagnostics</h2>
+      <p>We use third-party monitoring and diagnostic services to help improve the stability and reliability of the Service.</p>
+
+      <h3>Sentry</h3>
+      <p>We use Sentry for application monitoring, crash reporting, diagnostics, and error tracking.</p>
+      <p>Sentry may receive technical information such as:</p>
+      <ul>
+        <li>Device information</li>
+        <li>Error reports</li>
+        <li>Crash logs</li>
+        <li>Diagnostic data</li>
+        <li>Performance information</li>
+      </ul>
+      <p>For more information, please review Sentry's privacy policy: <a href="https://sentry.io/privacy/" rel="noopener noreferrer">https://sentry.io/privacy/</a></p>
+
+      <h2>Cookies and Similar Technologies</h2>
+      <p>The Service may use cookies, local storage, SDKs, and similar technologies to:</p>
+      <ul>
+        <li>Maintain user sessions</li>
+        <li>Improve functionality</li>
+        <li>Remember preferences</li>
+        <li>Monitor performance and reliability</li>
+      </ul>
+      <p>Where required by applicable law, we will obtain consent before using non-essential technologies.</p>
+
+      <h2>Payments</h2>
+      <p>Payments for premium services, subscriptions, or purchases may be processed through third-party payment providers or external payment websites.</p>
+      <p>We do not store complete payment card information on our servers.</p>
+      <p>Payment providers are responsible for handling payment information in accordance with their own privacy policies.</p>
+
+      <h2>Sharing of Information</h2>
+      <p>We do not sell personal information.</p>
+      <p>We may share information:</p>
+      <ul>
+        <li>With service providers that help operate the Service</li>
+        <li>To comply with legal obligations</li>
+        <li>To protect our rights, users, or the public</li>
+        <li>In connection with a merger, acquisition, or business transfer</li>
+        <li>With your consent</li>
+      </ul>
+
+      <h2>International Data Transfers</h2>
+      <p>Your information may be processed and stored in countries outside your country of residence.</p>
+      <p>Where required by applicable law, appropriate safeguards will be implemented to protect personal data during international transfers.</p>
+
+      <h2>Data Retention</h2>
+      <p>We retain information only for as long as necessary to provide the Service and fulfill legal obligations.</p>
+      <p>Retention periods may vary depending on:</p>
+      <ul>
+        <li>The type of information collected</li>
+        <li>Legal requirements</li>
+        <li>Security and fraud prevention needs</li>
+        <li>Operational requirements</li>
+      </ul>
+      <p>When information is no longer required, it will be deleted or anonymized where reasonably possible.</p>
+
+      <h2>Data Deletion</h2>
+      <p>You may request deletion of your account and personal information by contacting us at: <a href="mailto:info@aiaplus.com">info@aiaplus.com</a></p>
+      <p>We will process deletion requests within a reasonable timeframe, subject to any legal obligations requiring retention.</p>
+      <p>Certain information may be retained for security, fraud prevention, legal compliance, or dispute resolution purposes.</p>
+
+      <h2>Your Rights</h2>
+      <p>Depending on your location and applicable laws, you may have rights including:</p>
+      <ul>
+        <li>Access to your personal information</li>
+        <li>Correction of inaccurate information</li>
+        <li>Deletion of personal information</li>
+        <li>Restriction of processing</li>
+        <li>Objection to processing</li>
+        <li>Withdrawal of consent</li>
+        <li>Data portability</li>
+      </ul>
+      <p>To exercise these rights, contact: <a href="mailto:info@aiaplus.com">info@aiaplus.com</a></p>
+
+      <h2>Children's Privacy</h2>
+      <p>The Service is not intended for children under the age of 13.</p>
+      <p>We do not knowingly collect personal information from children under 13. If we become aware that such information has been collected, we will take reasonable steps to delete it.</p>
+      <p>Parents or guardians who believe that a child has provided personal information should contact us immediately.</p>
+
+      <h2>Security</h2>
+      <p>We implement reasonable administrative, technical, and organizational safeguards designed to protect information from unauthorized access, disclosure, alteration, or destruction.</p>
+      <p>However, no method of electronic transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
+
+      <h2>Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy from time to time.</p>
+      <p>Any changes will be posted on this page together with an updated effective date.</p>
+      <p>Continued use of the Service after changes become effective constitutes acceptance of the updated Privacy Policy.</p>
+
+      <h2>Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy or our privacy practices, please contact:</p>
+      <p>
+        Paliz<br>
+        Website: <a href="https://aiaplus.com">aiaplus.com</a><br>
+        Email: <a href="mailto:info@aiaplus.com">info@aiaplus.com</a><br>
+        Country: United Kingdom
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="footer-brand" href="https://aiaplus.com" aria-label="AiA home">
+        <img class="footer-logo" src="./assets/aia_logo.svg" alt="" width="32" height="32">
+        <span class="footer-name">AiA</span>
+      </a>
+      <p class="footer-copy">&copy; 2026 Paliz. All rights reserved.</p>
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="https://aiaplus.com">aiaplus.com</a>
+        <a href="mailto:info@aiaplus.com">info@aiaplus.com</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
